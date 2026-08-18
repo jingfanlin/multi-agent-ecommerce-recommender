@@ -1,0 +1,362 @@
+[
+  {
+    "user_id": "U001",
+    "nickname": "买家001",
+    "size": "S",
+    "register_days": 909,
+    "city_tier": "二线",
+    "_true_style": "紧身",
+    "_true_price_band": [
+      159,
+      239
+    ]
+  },
+  {
+    "user_id": "U002",
+    "nickname": "买家002",
+    "size": "L",
+    "register_days": 550,
+    "city_tier": "新一线",
+    "_true_style": "阔腿",
+    "_true_price_band": [
+      69,
+      99
+    ]
+  },
+  {
+    "user_id": "U003",
+    "nickname": "买家003",
+    "size": "XL",
+    "register_days": 1097,
+    "city_tier": "三线及以下",
+    "_true_style": "小脚",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  },
+  {
+    "user_id": "U004",
+    "nickname": "买家004",
+    "size": "M",
+    "register_days": 80,
+    "city_tier": "二线",
+    "_true_style": "小脚",
+    "_true_price_band": [
+      99,
+      159
+    ]
+  },
+  {
+    "user_id": "U005",
+    "nickname": "买家005",
+    "size": "XXL",
+    "register_days": 1156,
+    "city_tier": "二线",
+    "_true_style": "小脚",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  },
+  {
+    "user_id": "U006",
+    "nickname": "买家006",
+    "size": "M",
+    "register_days": 408,
+    "city_tier": "三线及以下",
+    "_true_style": "锥形",
+    "_true_price_band": [
+      69,
+      99
+    ]
+  },
+  {
+    "user_id": "U007",
+    "nickname": "买家007",
+    "size": "XL",
+    "register_days": 101,
+    "city_tier": "二线",
+    "_true_style": "阔腿",
+    "_true_price_band": [
+      69,
+      99
+    ]
+  },
+  {
+    "user_id": "U008",
+    "nickname": "买家008",
+    "size": "M",
+    "register_days": 95,
+    "city_tier": "三线及以下",
+    "_true_style": "阔腿",
+    "_true_price_band": [
+      159,
+      239
+    ]
+  },
+  {
+    "user_id": "U009",
+    "nickname": "买家009",
+    "size": "S",
+    "register_days": 1165,
+    "city_tier": "二线",
+    "_true_style": "小脚",
+    "_true_price_band": [
+      159,
+      239
+    ]
+  },
+  {
+    "user_id": "U010",
+    "nickname": "买家010",
+    "size": "XL",
+    "register_days": 404,
+    "city_tier": "新一线",
+    "_true_style": "微喇",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  },
+  {
+    "user_id": "U011",
+    "nickname": "买家011",
+    "size": "S",
+    "register_days": 783,
+    "city_tier": "三线及以下",
+    "_true_style": "微喇",
+    "_true_price_band": [
+      99,
+      159
+    ]
+  },
+  {
+    "user_id": "U012",
+    "nickname": "买家012",
+    "size": "L",
+    "register_days": 567,
+    "city_tier": "一线",
+    "_true_style": "小脚",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  },
+  {
+    "user_id": "U013",
+    "nickname": "买家013",
+    "size": "XXL",
+    "register_days": 237,
+    "city_tier": "一线",
+    "_true_style": "微喇",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  },
+  {
+    "user_id": "U014",
+    "nickname": "买家014",
+    "size": "S",
+    "register_days": 823,
+    "city_tier": "一线",
+    "_true_style": "小脚",
+    "_true_price_band": [
+      99,
+      159
+    ]
+  },
+  {
+    "user_id": "U015",
+    "nickname": "买家015",
+    "size": "L",
+    "register_days": 899,
+    "city_tier": "三线及以下",
+    "_true_style": "直筒",
+    "_true_price_band": [
+      69,
+      99
+    ]
+  },
+  {
+    "user_id": "U016",
+    "nickname": "买家016",
+    "size": "M",
+    "register_days": 570,
+    "city_tier": "新一线",
+    "_true_style": "阔腿",
+    "_true_price_band": [
+      99,
+      159
+    ]
+  },
+  {
+    "user_id": "U017",
+    "nickname": "买家017",
+    "size": "S",
+    "register_days": 62,
+    "city_tier": "二线",
+    "_true_style": "小脚",
+    "_true_price_band": [
+      69,
+      99
+    ]
+  },
+  {
+    "user_id": "U018",
+    "nickname": "买家018",
+    "size": "M",
+    "register_days": 868,
+    "city_tier": "三线及以下",
+    "_true_style": "锥形",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  },
+  {
+    "user_id": "U019",
+    "nickname": "买家019",
+    "size": "XL",
+    "register_days": 1024,
+    "city_tier": "一线",
+    "_true_style": "微喇",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  },
+  {
+    "user_id": "U020",
+    "nickname": "买家020",
+    "size": "S",
+    "register_days": 338,
+    "city_tier": "三线及以下",
+    "_true_style": "微喇",
+    "_true_price_band": [
+      159,
+      239
+    ]
+  },
+  {
+    "user_id": "U021",
+    "nickname": "买家021",
+    "size": "XXL",
+    "register_days": 392,
+    "city_tier": "一线",
+    "_true_style": "小脚",
+    "_true_price_band": [
+      159,
+      239
+    ]
+  },
+  {
+    "user_id": "U022",
+    "nickname": "买家022",
+    "size": "XL",
+    "register_days": 604,
+    "city_tier": "一线",
+    "_true_style": "小脚",
+    "_true_price_band": [
+      159,
+      239
+    ]
+  },
+  {
+    "user_id": "U023",
+    "nickname": "买家023",
+    "size": "M",
+    "register_days": 459,
+    "city_tier": "一线",
+    "_true_style": "锥形",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  },
+  {
+    "user_id": "U024",
+    "nickname": "买家024",
+    "size": "S",
+    "register_days": 938,
+    "city_tier": "二线",
+    "_true_style": "微喇",
+    "_true_price_band": [
+      159,
+      239
+    ]
+  },
+  {
+    "user_id": "U025",
+    "nickname": "买家025",
+    "size": "L",
+    "register_days": 108,
+    "city_tier": "一线",
+    "_true_style": "紧身",
+    "_true_price_band": [
+      159,
+      239
+    ]
+  },
+  {
+    "user_id": "U026",
+    "nickname": "买家026",
+    "size": "M",
+    "register_days": 792,
+    "city_tier": "一线",
+    "_true_style": "紧身",
+    "_true_price_band": [
+      69,
+      99
+    ]
+  },
+  {
+    "user_id": "U027",
+    "nickname": "买家027",
+    "size": "S",
+    "register_days": 1007,
+    "city_tier": "三线及以下",
+    "_true_style": "锥形",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  },
+  {
+    "user_id": "U028",
+    "nickname": "买家028",
+    "size": "XXL",
+    "register_days": 403,
+    "city_tier": "一线",
+    "_true_style": "阔腿",
+    "_true_price_band": [
+      69,
+      99
+    ]
+  },
+  {
+    "user_id": "U029",
+    "nickname": "买家029",
+    "size": "S",
+    "register_days": 908,
+    "city_tier": "二线",
+    "_true_style": "直筒",
+    "_true_price_band": [
+      99,
+      159
+    ]
+  },
+  {
+    "user_id": "U030",
+    "nickname": "买家030",
+    "size": "L",
+    "register_days": 890,
+    "city_tier": "一线",
+    "_true_style": "锥形",
+    "_true_price_band": [
+      239,
+      359
+    ]
+  }
+]

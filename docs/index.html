@@ -1,0 +1,973 @@
+<meta charset="utf-8">
+<title>多 Agent 电商推荐系统</title>
+<style>
+  :root {
+    --ground:        #F1F3F7;
+    --surface:       #FFFFFF;
+    --surface-2:     #E7EBF2;
+    --ink:           #16223D;
+    --ink-2:         #3D4E6E;
+    --muted:         #5C6B87;
+    --line:          #D2D9E5;
+    --line-soft:     #E2E7EF;
+    --accent:        #8F5F12;
+    --accent-bright: #C8892B;
+    --critical:      #A32F26;
+    --critical-bg:   #F8E6E3;
+    --ok:            #276B54;
+    --ok-bg:         #E2F0EA;
+    --indigo:        #2E4A7D;
+    --twill:         rgba(46, 74, 125, 0.055);
+    --shadow:        0 1px 2px rgba(22, 34, 61, .06), 0 6px 18px rgba(22, 34, 61, .05);
+
+    --sans: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Source Han Sans SC", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+    --mono: "JetBrains Mono", "Cascadia Mono", "SF Mono", Consolas, "Liberation Mono", ui-monospace, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:        #0E1727;
+      --surface:       #16223A;
+      --surface-2:     #1E2C48;
+      --ink:           #E7ECF5;
+      --ink-2:         #C2CEE2;
+      --muted:         #8497B5;
+      --line:          #2B3B59;
+      --line-soft:     #223047;
+      --accent:        #D9A44E;
+      --accent-bright: #EBBC72;
+      --critical:      #E8776A;
+      --critical-bg:   #3B1F1B;
+      --ok:            #62B896;
+      --ok-bg:         #16302A;
+      --indigo:        #8AA8CC;
+      --twill:         rgba(150, 182, 226, 0.05);
+      --shadow:        0 1px 2px rgba(0, 0, 0, .28), 0 6px 20px rgba(0, 0, 0, .22);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground:        #0E1727;
+    --surface:       #16223A;
+    --surface-2:     #1E2C48;
+    --ink:           #E7ECF5;
+    --ink-2:         #C2CEE2;
+    --muted:         #8497B5;
+    --line:          #2B3B59;
+    --line-soft:     #223047;
+    --accent:        #D9A44E;
+    --accent-bright: #EBBC72;
+    --critical:      #E8776A;
+    --critical-bg:   #3B1F1B;
+    --ok:            #62B896;
+    --ok-bg:         #16302A;
+    --indigo:        #8AA8CC;
+    --twill:         rgba(150, 182, 226, 0.05);
+    --shadow:        0 1px 2px rgba(0, 0, 0, .28), 0 6px 20px rgba(0, 0, 0, .22);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  .prose { max-width: 40em; }
+
+  /* ---------- masthead ---------- */
+  .masthead {
+    position: relative;
+    padding: 72px 0 52px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+  }
+  .masthead::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(63deg, var(--twill) 0 2px, transparent 2px 7px);
+    pointer-events: none;
+  }
+  .masthead > * { position: relative; }
+
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: .7rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 18px;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 5.2vw, 3.15rem);
+    font-weight: 800;
+    letter-spacing: -.025em;
+    line-height: 1.22;
+    text-wrap: balance;
+    margin: 0 0 20px;
+  }
+
+  .deck {
+    max-width: 34em;
+    font-size: 1.06rem;
+    color: var(--ink-2);
+    margin: 0 0 34px;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 34px;
+    font-family: var(--mono);
+    font-size: .78rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .meta b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- structure ---------- */
+  section { padding: 58px 0 4px; }
+
+  .stitch {
+    height: 2px;
+    border: 0;
+    margin: 58px 0 0;
+    background-image: repeating-linear-gradient(90deg, var(--accent) 0 10px, transparent 10px 19px);
+    opacity: .55;
+  }
+
+  h2 {
+    font-size: clamp(1.35rem, 3vw, 1.8rem);
+    font-weight: 700;
+    letter-spacing: -.015em;
+    line-height: 1.35;
+    text-wrap: balance;
+    margin: 0 0 6px;
+  }
+  .sub {
+    font-family: var(--mono);
+    font-size: .7rem;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 22px;
+  }
+  h3 {
+    font-size: 1.02rem;
+    font-weight: 700;
+    letter-spacing: -.005em;
+    margin: 32px 0 10px;
+  }
+  p { margin: 0 0 16px; }
+  strong { font-weight: 700; color: var(--ink); }
+
+  code {
+    font-family: var(--mono);
+    font-size: .86em;
+    background: var(--surface-2);
+    padding: .12em .38em;
+    border-radius: 3px;
+  }
+
+  pre {
+    font-family: var(--mono);
+    font-size: .82rem;
+    line-height: 1.75;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    padding: 14px 18px;
+    overflow-x: auto;
+    margin: 0 0 12px;
+  }
+  pre code { background: none; padding: 0; font-size: 1em; }
+  .cmt { color: var(--muted); }
+
+  /* ---------- tables ---------- */
+  .scroll { overflow-x: auto; margin: 0 0 8px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .88rem;
+    line-height: 1.6;
+    min-width: 540px;
+  }
+  th, td {
+    text-align: left;
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--line-soft);
+    vertical-align: top;
+  }
+  th {
+    font-family: var(--mono);
+    font-size: .68rem;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap;
+  }
+  td.num, th.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tbody tr:last-child td { border-bottom: 0; }
+  .agent-id { font-family: var(--mono); font-size: .8rem; color: var(--indigo); white-space: nowrap; }
+
+  /* ---------- split thesis ---------- */
+  .split {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+    margin: 26px 0 8px;
+  }
+  .col {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 22px 24px 8px;
+    box-shadow: var(--shadow);
+  }
+  .col-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: .72rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .col-head.py { color: var(--indigo); }
+  .col-head.llm { color: var(--accent); }
+  .col p.why { font-size: .88rem; color: var(--muted); margin: 0 0 16px; line-height: 1.7; }
+  .col ul { margin: 0 0 18px; padding-left: 0; list-style: none; }
+  .col li {
+    font-size: .92rem;
+    padding: 7px 0 7px 20px;
+    position: relative;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .col li:last-child { border-bottom: 0; }
+  .col li::before {
+    content: "";
+    position: absolute; left: 2px; top: 15px;
+    width: 7px; height: 7px;
+  }
+  .col.py li::before { border: 1.5px solid var(--indigo); }
+  .col.llm li::before { background: var(--accent); border-radius: 50%; }
+
+  /* ---------- diagram ---------- */
+  figure { margin: 26px 0 0; }
+  .diagram {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 8px 4px;
+    overflow-x: auto;
+    box-shadow: var(--shadow);
+  }
+  .diagram svg { display: block; min-width: 720px; width: 100%; height: auto; }
+  .n-box { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
+  .n-box.router { fill: var(--surface-2); stroke: var(--indigo); }
+  .n-out { fill: var(--surface-2); stroke: var(--indigo); stroke-width: 1.5; stroke-dasharray: 4 3; }
+  .n-id { font-family: var(--mono); font-size: 12.5px; fill: var(--ink); font-weight: 600; }
+  .n-cn { font-family: var(--sans); font-size: 11.5px; fill: var(--muted); }
+  .edge { stroke: var(--indigo); stroke-width: 1.5; fill: none; opacity: .7; }
+  .edge.branch { stroke-dasharray: 5 4; }
+  .lane-label { font-family: var(--mono); font-size: 10.5px; fill: var(--muted); letter-spacing: .12em; }
+  .lane-bg { fill: var(--surface-2); opacity: .5; }
+  .mk-llm { fill: var(--accent-bright); }
+  .mk-py { fill: none; stroke: var(--indigo); stroke-width: 1.5; }
+  .mk-cond { fill: none; stroke: var(--accent-bright); stroke-width: 1.5; stroke-dasharray: 2.2 2; }
+
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    font-family: var(--mono);
+    font-size: .72rem;
+    color: var(--muted);
+    margin-top: 14px;
+  }
+  .key { display: inline-flex; align-items: center; gap: 7px; }
+  .key svg { flex: none; }
+
+  /* ---------- timing ---------- */
+  .chart {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 24px 26px;
+    margin: 26px 0 0;
+    box-shadow: var(--shadow);
+  }
+  .chart + .chart { margin-top: 16px; }
+  .chart-title {
+    font-family: var(--mono);
+    font-size: .72rem;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 20px;
+  }
+  .row { display: grid; grid-template-columns: 108px 1fr 62px; align-items: center; gap: 14px; margin-bottom: 11px; }
+  .row:last-child { margin-bottom: 0; }
+  .row .lbl { font-family: var(--mono); font-size: .78rem; color: var(--ink-2); }
+  .row .val { font-family: var(--mono); font-size: .78rem; color: var(--ink); font-variant-numeric: tabular-nums; text-align: right; }
+  .track { height: 15px; background: var(--surface-2); border-radius: 2px; position: relative; overflow: hidden; }
+  .bar { height: 100%; border-radius: 2px; transform-origin: left center; }
+  .bar.par { background: var(--indigo); }
+  .bar.serial { background: var(--surface-2); border: 1.5px dashed var(--accent); }
+  .bar.wall { background: var(--accent); }
+  .animate .bar { animation: grow .85s cubic-bezier(.22,.75,.3,1) both; }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @media (prefers-reduced-motion: reduce) {
+    .animate .bar { animation: none; }
+  }
+  .axis {
+    display: flex; justify-content: space-between;
+    font-family: var(--mono); font-size: .68rem; color: var(--muted);
+    margin: 6px 0 0 122px;
+    font-variant-numeric: tabular-nums;
+  }
+  .verdict {
+    margin-top: 20px; padding-top: 18px;
+    border-top: 1px solid var(--line-soft);
+    font-size: .92rem; color: var(--ink-2);
+  }
+  .verdict b { color: var(--accent); font-family: var(--mono); font-size: .95em; }
+
+  /* ---------- alerts ---------- */
+  .alerts { display: grid; gap: 10px; margin: 24px 0 0; }
+  .alert {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 14px;
+    align-items: start;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--critical);
+    border-radius: 4px;
+    padding: 14px 18px;
+  }
+  .chip {
+    font-family: var(--mono);
+    font-size: .64rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    background: var(--critical-bg);
+    color: var(--critical);
+    padding: 3px 8px;
+    border-radius: 3px;
+    white-space: nowrap;
+    margin-top: 3px;
+  }
+  .alert-body { font-size: .93rem; line-height: 1.65; }
+  .alert-body .m { font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--critical); font-weight: 600; }
+
+  /* ---------- recommendations ---------- */
+  .recs { display: grid; gap: 10px; margin: 24px 0 0; }
+  .rec {
+    display: grid;
+    grid-template-columns: 26px 1fr 170px;
+    gap: 18px;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 14px 18px;
+  }
+  .rk { font-family: var(--mono); font-size: 1.05rem; color: var(--accent); font-weight: 700; }
+  .rec-title { display: block; font-weight: 600; font-size: .95rem; }
+  .rec-meta { font-family: var(--mono); font-size: .74rem; color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 400; }
+  .rec-why { display: block; font-size: .87rem; color: var(--ink-2); line-height: 1.6; margin-top: 3px; }
+  .stack { display: flex; height: 9px; border-radius: 2px; overflow: hidden; background: var(--surface-2); }
+  .stack i { display: block; height: 100%; }
+  .s-style { background: var(--indigo); }
+  .s-price { background: var(--accent); }
+  .s-hot   { background: var(--ok); }
+  .s-cf    { background: var(--muted); }
+  .stack-key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-family: var(--mono); font-size: .68rem; color: var(--muted); margin-top: 8px; }
+  .stack-key span { display: inline-flex; align-items: center; gap: 5px; }
+  .sw { width: 9px; height: 9px; border-radius: 2px; flex: none; }
+  .score { display: block; font-family: var(--mono); font-size: .72rem; color: var(--muted); text-align: right; margin-top: 5px; font-variant-numeric: tabular-nums; }
+
+  /* ---------- actions ---------- */
+  .actions { counter-reset: act; display: grid; gap: 0; margin: 22px 0 0; }
+  .act {
+    display: grid;
+    grid-template-columns: 30px 78px 1fr;
+    gap: 16px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--line-soft);
+    align-items: baseline;
+  }
+  .act:last-child { border-bottom: 0; }
+  .act::before {
+    counter-increment: act;
+    content: counter(act);
+    font-family: var(--mono);
+    font-size: .82rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .owner {
+    font-family: var(--mono);
+    font-size: .68rem;
+    letter-spacing: .08em;
+    color: var(--indigo);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 2px 7px;
+    text-align: center;
+  }
+  .act-text { display: block; font-size: .93rem; line-height: 1.65; }
+  .act-why { display: block; font-size: .82rem; color: var(--muted); margin-top: 3px; line-height: 1.6; }
+
+  /* ---------- misc ---------- */
+  .note {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--indigo);
+    border-radius: 4px;
+    padding: 16px 20px;
+    font-size: .92rem;
+    color: var(--ink-2);
+    margin: 22px 0 0;
+    max-width: 46em;
+  }
+  .note b { color: var(--ink); }
+
+  footer {
+    margin-top: 64px;
+    padding: 30px 0 56px;
+    border-top: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: .74rem;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 28px;
+  }
+
+  @media (max-width: 620px) {
+    .rec { grid-template-columns: 22px 1fr; }
+    .rec > .rec-scores { grid-column: 2; }
+    .row { grid-template-columns: 92px 1fr 56px; gap: 10px; }
+    .axis { margin-left: 102px; }
+    .act { grid-template-columns: 22px 1fr; }
+    .act .owner { grid-column: 2; justify-self: start; }
+    .act .act-text { grid-column: 2; }
+  }
+</style>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="eyebrow">LangGraph · Multi-Agent · DeepSeek</p>
+    <h1>多 Agent 电商推荐系统</h1>
+    <p class="deck">九个分工明确的 Agent 协作,同时服务买家推荐与店主经营决策。核心是把确定性计算和 LLM 生成彻底分开——数字每次都一样,模型只在它可靠的地方开口。</p>
+    <div class="meta">
+      <span><b>9</b> 个 Agent</span>
+      <span><b>28</b> 项单测通过</span>
+      <span><b>3</b> 路并行执行</span>
+      <span>Python <b>3.12</b></span>
+      <span>LangGraph <b>1.2.11</b></span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h2>为什么不是一条线性工作流</h2>
+    <p class="sub">设计出发点</p>
+    <div class="prose">
+      <p>上一个项目(n8n 淘宝日报)把「取数 → 算指标 → AI 总结 → 推送」自动化成一条直线,只调用一次 LLM。但真实的经营决策不是直线:</p>
+      <p>看店铺问题时,<strong>数据、定价、库存、营销是四个并行的视角</strong>,彼此独立又需要最后汇总;买家推荐和店主决策是<strong>两套完全不同的逻辑</strong>,得先判断意图再分流;而且不同环节对稳定性的要求根本不同——指标计算必须每次都一样,推荐文案却可以有创造性。</p>
+      <p>所以改用多 Agent 架构:每个 Agent 只做一件它擅长的事,协作关系交给图编排。</p>
+    </div>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>确定性计算与 LLM 分离</h2>
+    <p class="sub">核心设计决策</p>
+    <div class="prose">
+      <p>这是整个项目最重要的一条线。同一个 Agent 内部也要拆:先用 Python 把数算准,再把算好的结构化结果交给模型去解释。</p>
+    </div>
+
+    <div class="split">
+      <div class="col py">
+        <div class="col-head py">纯 Python · 确定性</div>
+        <p class="why">必须可复现、可单测。不能每次跑出不同结果,也不该让模型去猜明确的业务规则。</p>
+        <ul>
+          <li>同环比、售罄天数、毛利率、售罄率</li>
+          <li>异常判定:ROI 跌破盈亏线、退款率超红线</li>
+          <li>四路召回与加权排序</li>
+          <li>尺码缺货降权等业务规则</li>
+        </ul>
+      </div>
+      <div class="col llm">
+        <div class="col-head llm">DeepSeek · 生成</div>
+        <p class="why">需要语言理解和归纳,是模型真正擅长的部分。输入永远是已经算好的结构化数据。</p>
+        <ul>
+          <li>经营异常的原因归因</li>
+          <li>定价、补货、投放的策略建议</li>
+          <li>个性化推荐文案</li>
+          <li>多路结论的整合与取舍</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="note">
+      结果是:<b>异常判定不会因为模型波动而漏报,推荐排序也不会每次刷新都变</b>。而所有需要"说人话"的地方,依然由模型完成。
+    </div>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>Agent 编排图</h2>
+    <p class="sub">架构</p>
+    <div class="prose">
+      <p>Router 先判断意图再分流。C 端三个 Agent 串行(后者依赖前者输出);B 端三个 Agent 并行启动,三条边指向同一节点形成 fan-in,<code>marketing</code> 会等三路全部完成后才执行一次。</p>
+    </div>
+
+    <figure>
+      <div class="diagram">
+        <svg viewBox="0 0 1000 400" role="img" aria-label="Agent 编排图:router 分流到 C 端串行链路与 B 端并行链路">
+          <rect class="lane-bg" x="228" y="26" width="754" height="88" rx="5"></rect>
+          <rect class="lane-bg" x="228" y="150" width="754" height="222" rx="5"></rect>
+
+          <text class="lane-label" x="240" y="18">C 端 · 买家推荐 · 串行</text>
+          <text class="lane-label" x="240" y="142">B 端 · 店主决策 · 三路并行</text>
+
+          <!-- edges: router -> lanes -->
+          <path class="edge branch" d="M154 240 L192 240 L192 70 L246 70"></path>
+          <path class="edge branch" d="M154 240 L192 240 L192 192 L246 192"></path>
+          <path class="edge branch" d="M154 240 L192 240 L246 240"></path>
+          <path class="edge branch" d="M154 240 L192 240 L192 288 L246 288"></path>
+
+          <!-- C lane edges -->
+          <path class="edge" d="M400 70 L430 70"></path>
+          <path class="edge" d="M584 70 L614 70"></path>
+          <path class="edge" d="M768 70 L800 70"></path>
+
+          <!-- B lane converge -->
+          <path class="edge" d="M400 192 L430 192 L430 240 L460 240"></path>
+          <path class="edge" d="M400 240 L460 240"></path>
+          <path class="edge" d="M400 288 L430 288 L430 240 L460 240"></path>
+          <path class="edge" d="M614 240 L644 240"></path>
+          <path class="edge" d="M798 240 L828 240"></path>
+
+          <!-- arrowheads -->
+          <g fill="var(--indigo)" opacity=".7">
+            <path d="M246 70 l-7 -3.5 v7 z"></path>
+            <path d="M246 192 l-7 -3.5 v7 z"></path>
+            <path d="M246 240 l-7 -3.5 v7 z"></path>
+            <path d="M246 288 l-7 -3.5 v7 z"></path>
+            <path d="M430 70 l-7 -3.5 v7 z"></path>
+            <path d="M614 70 l-7 -3.5 v7 z"></path>
+            <path d="M800 70 l-7 -3.5 v7 z"></path>
+            <path d="M460 240 l-7 -3.5 v7 z"></path>
+            <path d="M644 240 l-7 -3.5 v7 z"></path>
+            <path d="M828 240 l-7 -3.5 v7 z"></path>
+          </g>
+
+          <!-- router -->
+          <rect class="n-box router" x="34" y="212" width="120" height="56" rx="4"></rect>
+          <text class="n-id" x="50" y="236">router</text>
+          <text class="n-cn" x="50" y="254">意图路由</text>
+          <circle class="mk-cond" cx="141" cy="223" r="4"></circle>
+
+          <!-- C lane nodes -->
+          <rect class="n-box" x="246" y="42" width="154" height="56" rx="4"></rect>
+          <text class="n-id" x="260" y="66">user_profile</text>
+          <text class="n-cn" x="260" y="84">用户画像</text>
+          <circle class="mk-llm" cx="387" cy="53" r="4"></circle>
+
+          <rect class="n-box" x="430" y="42" width="154" height="56" rx="4"></rect>
+          <text class="n-id" x="444" y="66">product_match</text>
+          <text class="n-cn" x="444" y="84">商品匹配</text>
+          <rect class="mk-py" x="567" y="49" width="8" height="8"></rect>
+
+          <rect class="n-box" x="614" y="42" width="154" height="56" rx="4"></rect>
+          <text class="n-id" x="628" y="66">copywriter</text>
+          <text class="n-cn" x="628" y="84">推荐文案</text>
+          <circle class="mk-llm" cx="755" cy="53" r="4"></circle>
+
+          <rect class="n-out" x="800" y="42" width="152" height="56" rx="4"></rect>
+          <text class="n-cn" x="816" y="76" style="font-size:12.5px; fill:var(--indigo); font-weight:600;">推荐结果</text>
+
+          <!-- B lane parallel nodes -->
+          <rect class="n-box" x="246" y="166" width="154" height="52" rx="4"></rect>
+          <text class="n-id" x="260" y="188">data_analyst</text>
+          <text class="n-cn" x="260" y="205">数据分析</text>
+          <circle class="mk-llm" cx="387" cy="177" r="4"></circle>
+
+          <rect class="n-box" x="246" y="214" width="154" height="52" rx="4"></rect>
+          <text class="n-id" x="260" y="236">pricing</text>
+          <text class="n-cn" x="260" y="253">定价策略</text>
+          <circle class="mk-llm" cx="387" cy="225" r="4"></circle>
+
+          <rect class="n-box" x="246" y="262" width="154" height="52" rx="4"></rect>
+          <text class="n-id" x="260" y="284">inventory</text>
+          <text class="n-cn" x="260" y="301">库存预警</text>
+          <circle class="mk-llm" cx="387" cy="273" r="4"></circle>
+
+          <rect class="n-box" x="460" y="214" width="154" height="52" rx="4"></rect>
+          <text class="n-id" x="474" y="236">marketing</text>
+          <text class="n-cn" x="474" y="253">营销建议</text>
+          <circle class="mk-llm" cx="601" cy="225" r="4"></circle>
+
+          <rect class="n-box" x="644" y="214" width="154" height="52" rx="4"></rect>
+          <text class="n-id" x="658" y="236">synthesizer</text>
+          <text class="n-cn" x="658" y="253">决策汇总</text>
+          <circle class="mk-llm" cx="785" cy="225" r="4"></circle>
+
+          <rect class="n-out" x="828" y="214" width="124" height="52" rx="4"></rect>
+          <text class="n-cn" x="843" y="245" style="font-size:12.5px; fill:var(--indigo); font-weight:600;">运营简报</text>
+        </svg>
+      </div>
+      <figcaption>
+        <span class="key"><svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="var(--accent-bright)"></circle></svg> 调用 LLM</span>
+        <span class="key"><svg width="10" height="10"><rect x="1" y="1" width="8" height="8" fill="none" stroke="var(--indigo)" stroke-width="1.5"></rect></svg> 纯 Python</span>
+        <span class="key"><svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="none" stroke="var(--accent-bright)" stroke-width="1.5" stroke-dasharray="2.2 2"></circle></svg> 规则优先,必要时才调用</span>
+      </figcaption>
+    </figure>
+
+    <h3>并行写入的冲突处理</h3>
+    <div class="prose">
+      <p>三个 Agent 同时向共享 State 的 <code>trace</code> 追加执行记录。State 里用 Reducer 声明归并方式,否则后写的会覆盖先写的:</p>
+    </div>
+    <pre><code>trace: Annotated[list[dict], operator.add]</code></pre>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>并行是真的并行</h2>
+    <p class="sub">实测验证</p>
+    <div class="prose">
+      <p>每个 Agent 在 trace 里记录自己的启动时刻与耗时。三路的启动偏移都是 0.01s,说明确实同时开跑,而不是被顺序执行。</p>
+    </div>
+
+    <div class="chart" id="chart-par">
+      <p class="chart-title">B 端三路 · 启动偏移与耗时</p>
+      <div class="row">
+        <span class="lbl">data_analyst</span>
+        <span class="track"><span class="bar par" style="width:72.5%"></span></span>
+        <span class="val">5.80s</span>
+      </div>
+      <div class="row">
+        <span class="lbl">inventory</span>
+        <span class="track"><span class="bar par" style="width:72.5%"></span></span>
+        <span class="val">5.80s</span>
+      </div>
+      <div class="row">
+        <span class="lbl">pricing</span>
+        <span class="track"><span class="bar par" style="width:90.1%"></span></span>
+        <span class="val">7.21s</span>
+      </div>
+      <div class="axis"><span>0s</span><span>2s</span><span>4s</span><span>6s</span><span>8s</span></div>
+    </div>
+
+    <div class="chart" id="chart-cmp">
+      <p class="chart-title">串行假设 vs 实际墙钟</p>
+      <div class="row">
+        <span class="lbl">三路耗时之和</span>
+        <span class="track"><span class="bar serial" style="width:94.1%"></span></span>
+        <span class="val">18.82s</span>
+      </div>
+      <div class="row">
+        <span class="lbl">实际墙钟跨度</span>
+        <span class="track"><span class="bar wall" style="width:36.1%"></span></span>
+        <span class="val">7.21s</span>
+      </div>
+      <div class="axis"><span>0s</span><span>5s</span><span>10s</span><span>15s</span><span>20s</span></div>
+      <p class="verdict">并行节省约 <b>61%</b> 时间。全流程(含 Router、Marketing、Synthesizer)墙钟 <b>15.42s</b>。</p>
+    </div>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>店主看到什么</h2>
+    <p class="sub">B 端 · 运行结果 · 2026-08-19</p>
+    <div class="prose">
+      <p>模拟数据在最近一天注入了一组经营异常。阈值判定由 Python 完成,四项全部被识别:</p>
+    </div>
+
+    <div class="alerts">
+      <div class="alert">
+        <span class="chip">high</span>
+        <span class="alert-body">投产比 <span class="m">1.15</span> 已跌破盈亏线 <span class="m">2.0</span>,推广处于亏损投放</span>
+      </div>
+      <div class="alert">
+        <span class="chip">high</span>
+        <span class="alert-body">退款率 <span class="m">37.9%</span> 超过红线 <span class="m">30%</span></span>
+      </div>
+      <div class="alert">
+        <span class="chip">high</span>
+        <span class="alert-body">支付转化率 <span class="m">1.72%</span> 低于下限 <span class="m">2%</span></span>
+      </div>
+      <div class="alert">
+        <span class="chip">high</span>
+        <span class="alert-body">推广花费环比 <span class="m">+35.2%</span> 但转化率环比 <span class="m">−40.7%</span>,加投未带来转化,存在无效流量</span>
+      </div>
+    </div>
+
+    <h3>汇总后的优先动作</h3>
+    <div class="prose">
+      <p>Synthesizer 把四路结论整合成带优先级和负责人的清单,以下是真实 LLM 输出:</p>
+    </div>
+
+    <div class="actions">
+      <div class="act">
+        <span class="owner">投手</span>
+        <span>
+          <span class="act-text">立即暂停直通车中投产比低于 1.5 的计划,尤其是那些带来高退款率流量的关键词和人群。</span>
+          <span class="act-why">这些计划在亏钱,且可能引入垃圾流量,导致转化率低和退款率高。</span>
+        </span>
+      </div>
+      <div class="act">
+        <span class="owner">运营</span>
+        <span>
+          <span class="act-text">低腰灰蓝微喇牛仔裤(423 件)启动清仓:设置 5 折促销,并搭配直播带货,目标一周内清完。</span>
+          <span class="act-why">库存积压严重,资金占用高,需快速回笼资金。</span>
+        </span>
+      </div>
+      <div class="act">
+        <span class="owner">客服</span>
+        <span>
+          <span class="act-text">检查最近发货和商品评价,找出退款率飙升的原因,并针对性地解决。</span>
+          <span class="act-why">退款率超过红线,可能影响店铺权重和流量质量,需尽快降低。</span>
+        </span>
+      </div>
+      <div class="act">
+        <span class="owner">投手</span>
+        <span>
+          <span class="act-text">将推广预算转移至万相台和手淘推荐中表现较好的计划,或新建以高转化人群为目标的计划。</span>
+          <span class="act-why">优化推广结构,提高投产比,减少无效花费。</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>买家看到什么</h2>
+    <p class="sub">C 端 · 运行结果 · 用户 U001</p>
+    <div class="prose">
+      <p>画像由行为流水反推:<strong>高活跃但未转化的紧身风格偏好新客</strong>,价格敏感度中等,尺码 S。排序完全由 Python 完成,每条推荐都能拆出四路召回的原始得分。</p>
+    </div>
+
+    <div class="recs">
+      <div class="rec">
+        <span class="rk">1</span>
+        <span>
+          <span class="rec-title">高腰水洗白紧身牛仔裤 <span class="rec-meta">¥218 · 评分 4.56</span></span>
+          <span class="rec-why">你爱紧身款,这条高腰水洗白正合身,但退款率高,S 码偏小,记得拍大一号。</span>
+        </span>
+        <span class="rec-scores">
+          <span class="stack">
+            <i class="s-style" style="width:54.4%"></i><i class="s-price" style="width:38.9%"></i><i class="s-hot" style="width:6.7%"></i><i class="s-cf" style="width:0%"></i>
+          </span>
+          <span class="score">综合 0.6434</span>
+        </span>
+      </div>
+      <div class="rec">
+        <span class="rk">2</span>
+        <span>
+          <span class="rec-title">中腰深蓝紧身牛仔裤 <span class="rec-meta">¥78 · 评分 4.82</span></span>
+          <span class="rec-why">紧身款里性价比超高,评分也高,S 码合适,放心入。</span>
+        </span>
+        <span class="rec-scores">
+          <span class="stack">
+            <i class="s-style" style="width:54.5%"></i><i class="s-price" style="width:37.5%"></i><i class="s-hot" style="width:1.7%"></i><i class="s-cf" style="width:6.2%"></i>
+          </span>
+          <span class="score">综合 0.6421</span>
+        </span>
+      </div>
+      <div class="rec">
+        <span class="rk">3</span>
+        <span>
+          <span class="rec-title">高腰水洗白紧身牛仔裤 <span class="rec-meta">¥78 · 评分 4.58</span></span>
+          <span class="rec-why">紧身白裤你肯定喜欢,但退款率有点高,S 码偏紧,建议拍大。</span>
+        </span>
+        <span class="rec-scores">
+          <span class="stack">
+            <i class="s-style" style="width:57.1%"></i><i class="s-price" style="width:39.3%"></i><i class="s-hot" style="width:3.6%"></i><i class="s-cf" style="width:0%"></i>
+          </span>
+          <span class="score">综合 0.6131</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="stack-key">
+      <span><i class="sw s-style"></i>风格偏好 0.35</span>
+      <span><i class="sw s-price"></i>价格带 0.25</span>
+      <span><i class="sw s-hot"></i>热销度 0.20</span>
+      <span><i class="sw s-cf"></i>协同过滤 0.20</span>
+    </div>
+
+    <h3>四路召回的逻辑</h3>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>召回路</th><th>逻辑</th><th class="num">权重</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>风格偏好</td><td>从行为流水加权统计:浏览 +1、加购 +3、下单 +5、退款 −4</td><td class="num">0.35</td></tr>
+          <tr><td>价格带匹配</td><td>落在用户历史价格带内满分,越偏离衰减越多</td><td class="num">0.25</td></tr>
+          <tr><td>热销度</td><td>销量 × 评分 × (1 − 退款率),高退款爆款不无脑推</td><td class="num">0.20</td></tr>
+          <tr><td>协同过滤</td><td>基于商品共现:买过同款的人还买了什么</td><td class="num">0.20</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      还有一条业务规则:<b>用户尺码缺货的商品降权 25% 但不剔除</b>——买家可能接受相近尺码或愿意等补货,直接过滤反而损失机会。
+    </div>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>九个 Agent 的分工</h2>
+    <p class="sub">职责表</p>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>Agent</th><th>处理方式</th><th>输出</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="agent-id">router</span><br>意图路由</td><td>关键词规则优先,无法区分时才调 LLM</td><td>consumer / operator / both</td></tr>
+          <tr><td><span class="agent-id">user_profile</span><br>用户画像</td><td>确定性统计聚合 + LLM 归纳标签</td><td>偏好风格、价格带、生命周期、风险提示</td></tr>
+          <tr><td><span class="agent-id">product_match</span><br>商品匹配</td><td>纯 Python,四路召回加权融合</td><td>Top-5 商品 + 各路得分明细</td></tr>
+          <tr><td><span class="agent-id">copywriter</span><br>推荐文案</td><td>LLM 生成</td><td>每个商品的个性化推荐理由</td></tr>
+          <tr><td><span class="agent-id">data_analyst</span><br>数据分析</td><td>同环比 + 阈值判定(Python)+ 归因(LLM)</td><td>指标快照、异常清单、原因分析</td></tr>
+          <tr><td><span class="agent-id">pricing</span><br>定价策略</td><td>毛利 / 售罄率 / 价格分位(Python)+ 建议(LLM)</td><td>提价 / 降价 / 维持 + 建议价格</td></tr>
+          <tr><td><span class="agent-id">inventory</span><br>库存预警</td><td>售罄天数预测(Python)+ 处置建议(LLM)</td><td>补货 / 清仓清单、资金占用提醒</td></tr>
+          <tr><td><span class="agent-id">marketing</span><br>营销建议</td><td>汇入上游三路结果,LLM 综合</td><td>推广调整、活动策划、预算建议</td></tr>
+          <tr><td><span class="agent-id">synthesizer</span><br>决策汇总</td><td>LLM 整合取舍</td><td>面向店主的优先动作清单</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>业务阈值</h2>
+    <p class="sub">config.py · 可按店铺情况调整</p>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>阈值</th><th class="num">默认值</th><th>含义</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>ROI_BREAKEVEN</code></td><td class="num">2.0</td><td>投产比盈亏线,低于此值推广亏损</td></tr>
+          <tr><td><code>ROI_HEALTHY</code></td><td class="num">3.0</td><td>投产比健康线</td></tr>
+          <tr><td><code>REFUND_RATE_ALERT</code></td><td class="num">30%</td><td>退款率红线</td></tr>
+          <tr><td><code>CONVERSION_RATE_ALERT</code></td><td class="num">2%</td><td>支付转化率下限</td></tr>
+          <tr><td><code>GROSS_MARGIN_FLOOR</code></td><td class="num">35%</td><td>毛利率下限</td></tr>
+          <tr><td><code>STOCKOUT_DAYS_ALERT</code></td><td class="num">7 天</td><td>售罄天数低于此值触发补货</td></tr>
+          <tr><td><code>OVERSTOCK_DAYS_ALERT</code></td><td class="num">90 天</td><td>售罄天数高于此值判定积压</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>模拟数据不是随机数</h2>
+    <p class="sub">数据建模</p>
+    <div class="prose">
+      <p>固定随机种子生成,每次结果一致。数值按女装牛仔裤类目的真实经营特征建模——这是作品集项目可信度的来源:</p>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>建模项</th><th>依据</th></tr></thead>
+        <tbody>
+          <tr><td>退货率按版型分层</td><td>紧身款基线 36%,阔腿款 20%——版型越贴身,尺码纠纷越多</td></tr>
+          <tr><td>销量长尾分布</td><td>前 4 款爆款 280–620 件,后 26 款接近滞销 0–45 件</td></tr>
+          <tr><td>滞销款压高库存</td><td>近 30 天销量低于 20 件的商品,库存反而在 150–900 件区间</td></tr>
+          <tr><td>成本率 30%–45%</td><td>符合该类目常见的毛利结构</td></tr>
+          <tr><td>行为漏斗</td><td>浏览 → 加购约 15%(价格落在偏好带内时提升到 28%)→ 下单 30%</td></tr>
+          <tr><td>ROI 反向推导</td><td>先抽当日投产比再反推推广花费,避免两者独立生成导致数值失真</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>没有 API Key 也能跑</h2>
+    <p class="sub">Mock 降级</p>
+    <div class="prose">
+      <p>每个调用 LLM 的 Agent 都有兜底实现,用规则生成合理的中文结论替代模型输出。LLM 超时、限流或返回非法 JSON 时也会自动降级,不会让整条链路崩溃。</p>
+      <p>好处很实际:演示时不会因为额度或网络卡住,调试编排逻辑不必每次烧 token,别人 clone 下来零配置就能运行。</p>
+    </div>
+    <pre><code><span class="cmt">[提示]</span> 未检测到 DEEPSEEK_API_KEY,以 mock 模式运行(流程完整,文案为兜底内容)</code></pre>
+  </section>
+
+  <hr class="stitch">
+
+  <section>
+    <h2>运行方式</h2>
+    <p class="sub">CLI</p>
+    <pre><code><span class="cmt"># 安装依赖并生成模拟数据</span>
+pip install -r requirements.txt
+python data/generate_mock_data.py</code></pre>
+    <pre><code><span class="cmt"># 买家推荐链路</span>
+python main.py --mode consumer --user-id U001
+
+<span class="cmt"># 店主决策链路</span>
+python main.py --mode operator --date 2026-08-19
+
+<span class="cmt"># 自然语言,由 Router 判断走哪条</span>
+python main.py --mode auto --query "帮我看看今天店铺哪里有问题"
+
+<span class="cmt"># 两条链路都跑</span>
+python main.py --mode both</code></pre>
+    <div class="prose">
+      <p>结果同时输出到终端和 <code>outputs/</code>:结构化 JSON(便于后续被 n8n 等平台消费)与可读的 Markdown 报告各一份。</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>LangGraph 1.2.11</span>
+    <span>Python 3.12</span>
+    <span>DeepSeek Chat</span>
+    <span>9 Agents · 28 tests</span>
+    <span>确定性计算与 LLM 分离</span>
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    var charts = document.querySelectorAll('.chart');
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('animate');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.35 });
+    charts.forEach(function (c) { io.observe(c); });
+  })();
+</script>

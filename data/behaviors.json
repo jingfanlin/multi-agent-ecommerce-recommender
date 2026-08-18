@@ -1,0 +1,5452 @@
+[
+  {
+    "user_id": "U001",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P026",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P026",
+    "action": "cart",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P040",
+    "action": "cart",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P016",
+    "action": "cart",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P016",
+    "action": "order",
+    "date": "2026-07-21",
+    "amount": 88.0
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U019",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "cart",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P025",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P025",
+    "action": "cart",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-07-21"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P003",
+    "action": "cart",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P003",
+    "action": "order",
+    "date": "2026-07-22",
+    "amount": 278.0
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P013",
+    "action": "cart",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P033",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P025",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "cart",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P033",
+    "action": "view",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P033",
+    "action": "cart",
+    "date": "2026-07-22"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P039",
+    "action": "cart",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P039",
+    "action": "order",
+    "date": "2026-07-23",
+    "amount": 88.0
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P039",
+    "action": "refund",
+    "date": "2026-07-23",
+    "amount": 88.0
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P040",
+    "action": "cart",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P027",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P008",
+    "action": "cart",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P008",
+    "action": "order",
+    "date": "2026-07-23",
+    "amount": 128.0
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P008",
+    "action": "refund",
+    "date": "2026-07-23",
+    "amount": 128.0
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P033",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-23"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P040",
+    "action": "cart",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P040",
+    "action": "order",
+    "date": "2026-07-24",
+    "amount": 228.0
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P026",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P027",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P034",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P024",
+    "action": "cart",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "cart",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "order",
+    "date": "2026-07-24",
+    "amount": 268.0
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-07-24"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P027",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P006",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "cart",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P026",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-25"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P035",
+    "action": "cart",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P008",
+    "action": "cart",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "cart",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P022",
+    "action": "cart",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P022",
+    "action": "order",
+    "date": "2026-07-26",
+    "amount": 228.0
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "cart",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P024",
+    "action": "cart",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P024",
+    "action": "order",
+    "date": "2026-07-26",
+    "amount": 228.0
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "cart",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P031",
+    "action": "cart",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P031",
+    "action": "order",
+    "date": "2026-07-26",
+    "amount": 268.0
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "cart",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-26"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P005",
+    "action": "cart",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-27"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P029",
+    "action": "cart",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P006",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P033",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-28"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P022",
+    "action": "cart",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P009",
+    "action": "cart",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P013",
+    "action": "cart",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P013",
+    "action": "order",
+    "date": "2026-07-29",
+    "amount": 178.0
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P013",
+    "action": "refund",
+    "date": "2026-07-29",
+    "amount": 178.0
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P035",
+    "action": "cart",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "cart",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "order",
+    "date": "2026-07-29",
+    "amount": 268.0
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "refund",
+    "date": "2026-07-29",
+    "amount": 268.0
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P031",
+    "action": "cart",
+    "date": "2026-07-29"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P007",
+    "action": "cart",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P037",
+    "action": "cart",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P037",
+    "action": "order",
+    "date": "2026-07-30",
+    "amount": 78.0
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U019",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P030",
+    "action": "cart",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P033",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P006",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P006",
+    "action": "cart",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-07-30"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P009",
+    "action": "cart",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "cart",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P008",
+    "action": "cart",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P008",
+    "action": "order",
+    "date": "2026-07-31",
+    "amount": 128.0
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-07-31"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P026",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P030",
+    "action": "cart",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P027",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P025",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "cart",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "order",
+    "date": "2026-08-01",
+    "amount": 128.0
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "refund",
+    "date": "2026-08-01",
+    "amount": 128.0
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P005",
+    "action": "cart",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P005",
+    "action": "order",
+    "date": "2026-08-01",
+    "amount": 138.0
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-01"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U019",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P019",
+    "action": "cart",
+    "date": "2026-08-02"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P012",
+    "action": "cart",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P016",
+    "action": "cart",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P016",
+    "action": "order",
+    "date": "2026-08-03",
+    "amount": 88.0
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "cart",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "order",
+    "date": "2026-08-03",
+    "amount": 228.0
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "refund",
+    "date": "2026-08-03",
+    "amount": 228.0
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P030",
+    "action": "cart",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-03"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P008",
+    "action": "cart",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P008",
+    "action": "order",
+    "date": "2026-08-04",
+    "amount": 128.0
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "order",
+    "date": "2026-08-04",
+    "amount": 118.0
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P032",
+    "action": "cart",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P032",
+    "action": "order",
+    "date": "2026-08-04",
+    "amount": 88.0
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P001",
+    "action": "cart",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P031",
+    "action": "cart",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P028",
+    "action": "cart",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "cart",
+    "date": "2026-08-04"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "order",
+    "date": "2026-08-04",
+    "amount": 138.0
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "refund",
+    "date": "2026-08-04",
+    "amount": 138.0
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P008",
+    "action": "cart",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P008",
+    "action": "order",
+    "date": "2026-08-05",
+    "amount": 128.0
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P006",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P025",
+    "action": "view",
+    "date": "2026-08-05"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P006",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P015",
+    "action": "cart",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P015",
+    "action": "order",
+    "date": "2026-08-06",
+    "amount": 78.0
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U019",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U019",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-06"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P009",
+    "action": "cart",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P039",
+    "action": "cart",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U019",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "cart",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P022",
+    "action": "cart",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P033",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P033",
+    "action": "cart",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P033",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P022",
+    "action": "cart",
+    "date": "2026-08-07"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P031",
+    "action": "cart",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P012",
+    "action": "cart",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P016",
+    "action": "cart",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P034",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P022",
+    "action": "cart",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "cart",
+    "date": "2026-08-08"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "order",
+    "date": "2026-08-08",
+    "amount": 88.0
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "refund",
+    "date": "2026-08-08",
+    "amount": 88.0
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "cart",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-09"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P026",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P020",
+    "action": "cart",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U009",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P009",
+    "action": "cart",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "cart",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "cart",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P033",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-10"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P024",
+    "action": "cart",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P025",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P027",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P006",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P033",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P027",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-11"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P025",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P025",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P021",
+    "action": "cart",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P002",
+    "action": "cart",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P002",
+    "action": "order",
+    "date": "2026-08-12",
+    "amount": 178.0
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P018",
+    "action": "cart",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "cart",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "order",
+    "date": "2026-08-12",
+    "amount": 238.0
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "refund",
+    "date": "2026-08-12",
+    "amount": 238.0
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "cart",
+    "date": "2026-08-12"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P011",
+    "action": "order",
+    "date": "2026-08-12",
+    "amount": 268.0
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P027",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "cart",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P006",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-08-13"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P012",
+    "action": "cart",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P017",
+    "action": "order",
+    "date": "2026-08-14",
+    "amount": 118.0
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P032",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U019",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P023",
+    "action": "cart",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P034",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P023",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-14"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P018",
+    "action": "cart",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P038",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P010",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P010",
+    "action": "cart",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P010",
+    "action": "order",
+    "date": "2026-08-15",
+    "amount": 168.0
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P010",
+    "action": "refund",
+    "date": "2026-08-15",
+    "amount": 168.0
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P007",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P030",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P030",
+    "action": "cart",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-15"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P029",
+    "action": "cart",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U019",
+    "product_id": "P015",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U019",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P040",
+    "action": "cart",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U022",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P022",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P020",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U026",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P026",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P026",
+    "action": "cart",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-16"
+  },
+  {
+    "user_id": "U001",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U008",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U014",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P027",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "cart",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P028",
+    "action": "order",
+    "date": "2026-08-17",
+    "amount": 118.0
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P001",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "cart",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P004",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U021",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U024",
+    "product_id": "P013",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P012",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P008",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P034",
+    "action": "view",
+    "date": "2026-08-17"
+  },
+  {
+    "user_id": "U002",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P040",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U007",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P024",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U012",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P002",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U015",
+    "product_id": "P002",
+    "action": "cart",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P021",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "cart",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "order",
+    "date": "2026-08-18",
+    "amount": 118.0
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P017",
+    "action": "refund",
+    "date": "2026-08-18",
+    "amount": 118.0
+  },
+  {
+    "user_id": "U017",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "cart",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P011",
+    "action": "order",
+    "date": "2026-08-18",
+    "amount": 268.0
+  },
+  {
+    "user_id": "U018",
+    "product_id": "P028",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P011",
+    "action": "cart",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P011",
+    "action": "order",
+    "date": "2026-08-18",
+    "amount": 268.0
+  },
+  {
+    "user_id": "U023",
+    "product_id": "P031",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P014",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U028",
+    "product_id": "P037",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P019",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U029",
+    "product_id": "P019",
+    "action": "cart",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-18"
+  },
+  {
+    "user_id": "U003",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P009",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U004",
+    "product_id": "P017",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U005",
+    "product_id": "P029",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U006",
+    "product_id": "P005",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P018",
+    "action": "cart",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U010",
+    "product_id": "P025",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U011",
+    "product_id": "P036",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U013",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U016",
+    "product_id": "P026",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P016",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U020",
+    "product_id": "P018",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P003",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U025",
+    "product_id": "P035",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P011",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U027",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-19"
+  },
+  {
+    "user_id": "U030",
+    "product_id": "P039",
+    "action": "view",
+    "date": "2026-08-19"
+  }
+]
